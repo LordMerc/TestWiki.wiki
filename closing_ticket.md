@@ -1,6 +1,6 @@
 # Closing Ticket
 
-Ticket #{{ticket_id}} will now be closed.  
+Ticket `#{{ticket_id}}` will now be closed.  
   
 You may receive a support survey 24 hours after the case is closed. Please take a moment to provide us feedback on the support you have received. j5create appreciates hearing from customers like you because your feedback will help us monitor and maintain the quality of our products and services.  
   
